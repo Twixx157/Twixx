@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mercedes-Benz &amp; BMW — модели</title>
+<style>
+  :root{
+    --merc:#1a1a1a; --merc-accent:#c9a961;
+    --bmw:#1b3a5c; --bmw-accent:#e3292b;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:#f4f5f7;color:#222;line-height:1.5}
+  header{background:linear-gradient(135deg,#111 0%,#222 100%);color:#fff;padding:34px 24px;text-align:center}
+  header h1{font-size:30px;letter-spacing:1px}
+  header p{color:#bbb;margin-top:8px;font-size:15px}
+  nav{display:flex;justify-content:center;gap:16px;margin:18px 0 0}
+  nav a{color:#e8e8e8;text-decoration:none;border:1px solid #555;padding:8px 18px;border-radius:30px;font-size:14px;transition:.2s}
+  nav a:hover{background:var(--merc-accent);border-color:var(--merc-accent);color:#111}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 20px 60px}
+  section{margin-top:34px}
+  .sec-head{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .sec-head h2{font-size:26px}
+  .badge{font-size:13px;padding:5px 12px;border-radius:20px;color:#fff}
+  .badge.merc{background:var(--merc-accent)}
+  .badge.bmw{background:var(--bmw-accent)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+  .card{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 6px 18px rgba(0,0,0,.08);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column}
+  .card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.14)}
+  .card img{width:100%;height:170px;object-fit:cover;display:block;background:#ddd}
+  .card .body{padding:16px 16px 20px;display:flex;flex-direction:column;flex:1}
+  .card h3{font-size:18px;margin-bottom:6px}
+  .card .brand{font-size:12px;text-transform:uppercase;letter-spacing:1px;color:#888;margin-bottom:10px}
+  .card p{font-size:14px;color:#555;flex:1}
+  .card .more{margin-top:12px;color:var(--bmw);text-decoration:none;font-weight:600;font-size:14px;align-self:flex-start}
+  .merc .card .more{color:var(--merc-accent)}
+  footer{text-align:center;padding:26px;color:#888;font-size:13px;border-top:1px solid #e3e6ea}
+  @media(max-width:640px){header h1{font-size:22px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Mercedes-Benz &amp; BMW</h1>
+  <p>Знаковые модели двух немецких марок — 2026 модельный год</p>
+  <nav>
+    <a href="#mercedes">Mercedes-Benz</a>
+    <a href="#bmw">BMW</a>
+    <a href="#about">О проекте</a>
+  </nav>
+</header>
+
+<div class="wrap">
+
+  <section id="mercedes">
+    <div class="sec-head">
+      <h2>Mercedes-Benz</h2>
+      <span class="badge merc">Премиум / AMG / EQ</span>
+    </div>
+    <div class="grid">
+
+      <div class="card merc">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/Mercedes-Benz_C-Class_W206_front.jpg/1280px-Mercedes-Benz_C-Class_W206_front.jpg" alt="Mercedes-Benz C-Class">
+        <div class="body">
+          <div class="brand">Седан</div>
+          <h3>C-Class (W206)</h3>
+          <p>Компактный премиум-седан, рестайлинг в середине жизненного цикла. Версии с ДВС и первый полностью электрический C-Class.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+      <div class="card merc">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Mercedes-Benz_GLC_300e_4MATIC.jpg/1280px-Mercedes-Benz_GLC_300e_4MATIC.jpg" alt="Mercedes-Benz GLC">
+        <div class="body">
+          <div class="brand">Кроссовер</div>
+          <h3>GLC / GLC Coupe</h3>
+          <p>Самый продаваемый кроссовер марки. Рестайлинг синхронизирован с электрической версией GLC EQ.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+      <div class="card merc">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/Mercedes-Benz_GLA_250e_4MATIC.jpg/1280px-Mercedes-Benz_GLA_250e_4MATIC.jpg" alt="Mercedes-Benz GLA">
+        <div class="body">
+          <div class="brand">Компактный SUV</div>
+          <h3>GLA (новое поколение)</h3>
+          <p>Обновлённый компактный кроссовер, включая электрическую версию с маркировкой «EQ Technology».</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+      <div class="card merc">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Mercedes-Benz_S-Class_W223_front.jpg/1280px-Mercedes-Benz_S-Class_W223_front.jpg" alt="Mercedes-Benz S-Class">
+        <div class="body">
+          <div class="brand">Флагман</div>
+          <h3>S-Class / Maybach S-Class</h3>
+          <p>Эталон представительского класса. В 2026 — рестайлинг, версия Maybach ожидается вслед за обновлённым S-Class.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+      <div class="card merc">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Mercedes-Benz_GLS_63_4MATIC%2B.jpg/1280px-Mercedes-Benz_GLS_63_4MATIC%2B.jpg" alt="Mercedes-Benz GLS">
+        <div class="body">
+          <div class="brand">Большой SUV</div>
+          <h3>GLS (рестайлинг)</h3>
+          <p>Трёхрядный флагманский внедорожник. Релиз обновлённой версии — в течение 2026 года, Maybach следует за ним.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+      <div class="card merc">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Mercedes-AMG_GT_63_4MATIC%2B.jpg/1280px-Mercedes-AMG_GT_63_4MATIC%2B.jpg" alt="Mercedes-AMG GT">
+        <div class="body">
+          <div class="brand">Спорт</div>
+          <h3>AMG GT / электрический суперседан</h3>
+          <p>Спортивная линейка AMG. В 2026 ожидается электрический суперседан — косвенная замена GT 4-Door Coupe.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="bmw">
+    <div class="sec-head">
+      <h2>BMW</h2>
+      <span class="badge bmw">Серии / M / i</span>
+    </div>
+    <div class="grid">
+
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/BMW_3_Series_G20_front.jpg/1280px-BMW_3_Series_G20_front.jpg" alt="BMW 3 Series">
+        <div class="body">
+          <div class="brand">Седан</div>
+          <h3>3 Series (G50)</h3>
+          <p>Новое поколение — старт в конце 2026. Бензин и подключаемые гибриды; юбилейная M340i xDrive 50 Jahre Edition.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/BMW_5_Series_G60_front.jpg/1280px-BMW_5_Series_G60_front.jpg" alt="BMW 5 Series">
+        <div class="body">
+          <div class="brand">Бизнес-седан</div>
+          <h3>5 Series / i5</h3>
+          <p>Седаны 530i, 540i, гибрид 550e и электрический i5. Зарядка гибридов выросла с 7,4 до 11 кВт.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/BMW_X3_G01_front.jpg/1280px-BMW_X3_G01_front.jpg" alt="BMW X3">
+        <div class="body">
+          <div class="brand">Компактный SUV</div>
+          <h3>X3 (G45)</h3>
+          <p>Новое поколение: длина +34 мм, Curved Display, BMW OS 9. Версии 20, 30 и M50 xDrive, позже — электрический iX3.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7d/BMW_X5_G05_front.jpg/1280px-BMW_X5_G05_front.jpg" alt="BMW X5">
+        <div class="body">
+          <div class="brand">Среднеразмерный SUV</div>
+          <h3>X5 / xDrive50e</h3>
+          <p>Один из самых популярных BMW в мире. В 2026 — новый кузов G65 с августа, гибрид на 483 л.с.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/BMW_iX_xDrive50.jpg/1280px-BMW_iX_xDrive50.jpg" alt="BMW iX">
+        <div class="body">
+          <div class="brand">Электро-SUV</div>
+          <h3>iX (2026)</h3>
+          <p>Крупное обновление: новые моторы, батарея до 112,8 кВт·ч, запас хода до 585 км, OS 8.5.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/BMW_M3_G80_front.jpg/1280px-BMW_M3_G80_front.jpg" alt="BMW M3">
+        <div class="body">
+          <div class="brand">M</div>
+          <h3>M3 / M5 G90</h3>
+          <p>M3 — культовая классика. M5 G90 — первый гибридный M5: V8 4,4 л + электромотор, 727 л.с., 0–100 за 3,5 с.</p>
+          <a class="more" href="#">Подробнее →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="about" style="margin-top:46px;background:#fff;border-radius:14px;padding:26px 28px;box-shadow:0 6px 18px rgba(0,0,0,.06)">
+    <h2 style="margin-bottom:10px">О проекте</h2>
+    <p style="color:#555;max-width:760px">Одностраничный обзор модельных рядов Mercedes-Benz и BMW на 2026 год: по шесть карточек на марку с фото и кратким описанием. Картинки загружаются с Wikimedia Commons — поэтому страница открывается без интернета-кабель-менеджмента, но требует доступа к сети для показа фото. Чтобы заменить изображения на свои, поменяйте ссылки в атрибутах <code style="background:#eef1f4;padding:2px 6px;border-radius:5px">src</code> внутри блоков <code style="background:#eef1f4;padding:2px 6px;border-radius:5px">&lt;img&gt;</code>.</p>
+  </section>
+
+</div>
+
+<footer>
+  Страница собрана 01.12.2026 · Модели и описания — по открытым данным о модельных рядах 2026 года
+</footer>
+</body>
+</html>
